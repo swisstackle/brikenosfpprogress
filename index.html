@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Brikeno's Functionalpatterns Progress</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+  <header>
+    <nav class="topnav">
+      <a class="brand" href="index.html">Brikeno's FP Progress</a>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </div>
+    </nav>
+    <h1>Brikeno's Functionalpatterns Progress</h1>
+  </header>
+
+  <main class="grid">
+    <!-- Sections are generated dynamically from per-exercise CSV files. Start the Node server and
+         drop files named `<key>.csv` in this directory. The client will fetch `/api/exercises` and
+         create one section per CSV. -->
+  </main>
+
+  <footer>
+    <small>Data driven from <code>data.csv</code>. Update CSV to add measurements or change videos.</small>
+  </footer>
+
+  <!-- Libraries: Chart.js + PapaParse (CSV parser) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
